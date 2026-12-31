@@ -172,9 +172,20 @@ export default function App() {
               ))}
             </ul>
           </div>
-          <div className="hero-art">
-            <div className="moon" />
-            <Raccoon className="big" />
+          <div className="hero-art collage">
+            <figure className="shot-card azul-card">
+              <div className="win" aria-hidden>
+                <i />
+                <i />
+                <i />
+              </div>
+              <img src="./azul.jpg" alt="AZUL Facturation" width="800" height="500" />
+              <figcaption className="chip">{c.hero.cardAzul}</figcaption>
+            </figure>
+            <figure className="shot-card spotter-card">
+              <img src="./hero-spotter.jpg" alt="Spotter" width="860" height="760" />
+              <figcaption className="chip status">{c.hero.cardSpotter}</figcaption>
+            </figure>
             <span className="sticker st1">
               <span dir="ltr">Java</span>
             </span>
@@ -421,12 +432,14 @@ export default function App() {
                 </span>{' '}
                 {c.contact.cv}
               </a>
+              <Raccoon className="mini" item="letter" />
             </div>
           </div>
         </section>
       </main>
 
       <footer className="footer">
+        <Raccoon className="tiny" item="none" />
         <span>
           © {new Date().getFullYear()} Asma Mostare · {c.footer}
         </span>

@@ -50,7 +50,8 @@ const fr = {
     ctaProjects: 'Voir mes projets',
     ctaCv: 'Télécharger mon CV',
     available: 'Disponible immédiatement',
-    bubble: 'Bonjour ! Moi c’est Pixel, je vous fais visiter 🦝',
+    cardAzul: 'Freelance · AZUL Facturation',
+    cardSpotter: 'App mobile · Spotter',
   },
   stats: [
     { n: '3+', l: 'ans d’expérience chez Norsys' },
@@ -81,8 +82,8 @@ const fr = {
     more: 'Voir {n} autres projets',
     less: 'Voir moins',
     summaries: [
-      'Sessions de formation technique, encadrement des stagiaires et des nouveaux arrivants',
       'Plateforme d’évaluation technique : écran d’examen façon IDE, kit UI partagé, mode sombre',
+      'Sessions de formation technique, encadrement des stagiaires et des nouveaux arrivants',
       'E-commerce B2B : fonctionnalités React / Next.js et composants du design system',
       'Assurance : gestion des contrats et signature électronique Yousign, de bout en bout',
       'Gestion d’auto-école : nouvelles fonctionnalités et maintenance',
@@ -90,8 +91,8 @@ const fr = {
       'Recueil du besoin, évolutions et développement Front / Back sur 5 projets',
     ],
     jobs: [
-      { role: 'Responsable de l’équipe formation', dates: 'Janv. 2026 – Nov. 2026', tech: [], points: ['Organisation et animation de sessions de formation technique.', 'Encadrement des stagiaires et accompagnement des nouveaux arrivants.', 'Amélioration des supports et des parcours de formation.'] },
       { project: 'Coding Hub', role: 'Développeuse Full Stack', dates: 'Nov. 2026', tech: tech.coding, points: ['Plateforme d’évaluation technique des candidats : refonte du back-office avec un kit UI partagé et un mode sombre.', 'Écran d’examen façon IDE, avec chrono et sauvegarde automatique.', 'Personnalisation par client (couleurs, emails) et éditeur de page d’accueil.'] },
+      { role: 'Responsable de l’équipe formation', dates: 'Janv. 2026 – Nov. 2026', tech: [], points: ['Organisation et animation de sessions de formation technique.', 'Encadrement des stagiaires et accompagnement des nouveaux arrivants.', 'Amélioration des supports et des parcours de formation.'] },
       { project: 'Descours & Cabaud · Prolians', role: 'Développeuse Front-End', dates: 'Juil. 2026 – Nov. 2026', tech: tech.prolians, points: ['Fonctionnalités Front-End en React, Next.js et TypeScript.', 'Conception de composants du design system.', 'Tests unitaires générés et relus avec GitHub Copilot.'] },
       { project: 'Fasst', role: 'Développeuse Full Stack', dates: 'Sept. 2025 – Avr. 2026', tech: tech.fasst, points: ['Gestion et signature des contrats d’assurance, du back-end au front-end.', 'Intégration de la signature électronique avec Yousign.'] },
       { project: 'CsrAe', role: 'Développeuse Full Stack', dates: 'Juil. 2025 – Sept. 2025', tech: tech.csrae, points: ['Application de gestion d’auto-école : nouvelles fonctionnalités, maintenance et évolutions.'] },
@@ -189,7 +190,8 @@ const en: Copy = {
     ctaProjects: 'See my projects',
     ctaCv: 'Download my CV (French)',
     available: 'Available now',
-    bubble: 'Hi! I’m Pixel, I’ll show you around 🦝',
+    cardAzul: 'Freelance · AZUL Facturation',
+    cardSpotter: 'Mobile app · Spotter',
   },
   stats: [
     { n: '3+', l: 'years at Norsys' },
@@ -220,8 +222,8 @@ const en: Copy = {
     more: 'Show {n} more projects',
     less: 'Show less',
     summaries: [
-      'Technical training sessions, mentoring interns and new hires',
       'Technical assessment platform: IDE-style exam screen, shared UI kit, dark mode',
+      'Technical training sessions, mentoring interns and new hires',
       'B2B e-commerce: React / Next.js features and design system components',
       'Insurance: contract management and Yousign e-signature, end to end',
       'Driving school management: new features and maintenance',
@@ -229,8 +231,8 @@ const en: Copy = {
       'Requirements, new features and front / back development across 5 projects',
     ],
     jobs: [
-      { role: 'Training Team Lead', dates: 'Jan 2026 – Nov 2026', tech: [], points: ['Planned and ran technical training sessions.', 'Mentored interns and onboarded new hires.', 'Improved training materials and learning paths.'] },
       { project: 'Coding Hub', role: 'Full Stack Developer', dates: 'Nov 2026', tech: tech.coding, points: ['Technical assessment platform for candidates: back-office redesign with a shared UI kit and dark mode.', 'IDE-style exam screen with a timer and autosave.', 'Per-client branding (colours, emails) and a landing page editor.'] },
+      { role: 'Training Team Lead', dates: 'Jan 2026 – Nov 2026', tech: [], points: ['Planned and ran technical training sessions.', 'Mentored interns and onboarded new hires.', 'Improved training materials and learning paths.'] },
       { project: 'Descours & Cabaud · Prolians', role: 'Front-End Developer', dates: 'Jul 2026 – Nov 2026', tech: tech.prolians, points: ['Front-end features with React, Next.js and TypeScript.', 'Designed components for the design system.', 'Unit tests generated and reviewed with GitHub Copilot.'] },
       { project: 'Fasst', role: 'Full Stack Developer', dates: 'Sep 2025 – Apr 2026', tech: tech.fasst, points: ['Insurance contract management and signing, back end to front end.', 'Integrated e-signature with Yousign.'] },
       { project: 'CsrAe', role: 'Full Stack Developer', dates: 'Jul 2025 – Sep 2025', tech: tech.csrae, points: ['Driving school management app: new features, maintenance and improvements.'] },
@@ -326,7 +328,8 @@ const ar: Copy = {
     ctaProjects: 'شاهد مشاريعي',
     ctaCv: 'حمّل سيرتي الذاتية (بالفرنسية)',
     available: 'متاحة ابتداءً من الآن',
-    bubble: 'مرحبا! أنا بيكسل، سأرافقك في جولة 🦝',
+    cardAzul: 'عمل حر · AZUL Facturation',
+    cardSpotter: 'تطبيق موبايل · Spotter',
   },
   stats: [
     { n: '3+', l: 'سنوات خبرة في Norsys' },
@@ -357,8 +360,8 @@ const ar: Copy = {
     more: 'عرض {n} مشاريع أخرى',
     less: 'عرض أقل',
     summaries: [
-      'دورات تكوينية تقنية وتأطير المتدربين والموظفين الجدد',
       'منصة للتقييم التقني: شاشة امتحان على شكل محرر كود، مكتبة واجهات مشتركة ووضع ليلي',
+      'دورات تكوينية تقنية وتأطير المتدربين والموظفين الجدد',
       'تجارة إلكترونية بين الشركات: خصائص React وNext.js ومكوّنات نظام التصميم',
       'التأمين: تدبير العقود والتوقيع الإلكتروني عبر Yousign من البداية إلى النهاية',
       'تدبير مدارس تعليم السياقة: خصائص جديدة وصيانة',
@@ -366,8 +369,8 @@ const ar: Copy = {
       'تحليل الحاجيات وتطوير الواجهتين الأمامية والخلفية في 5 مشاريع',
     ],
     jobs: [
-      { role: 'مسؤولة فريق التكوين', dates: 'يناير 2026 – نونبر 2026', tech: [], points: ['تنظيم وتنشيط دورات تكوينية تقنية.', 'تأطير المتدربين ومواكبة الموظفين الجدد.', 'تحسين المحتوى ومسارات التكوين.'] },
       { project: 'Coding Hub', role: 'مطوّرة Full Stack', dates: 'نونبر 2026', tech: tech.coding, points: ['منصة لتقييم المترشحين تقنيا: إعادة تصميم لوحة الإدارة بمكتبة واجهات مشتركة ووضع ليلي.', 'شاشة امتحان على شكل محرر كود، مع مؤقت وحفظ تلقائي.', 'تخصيص حسب كل عميل (الألوان، الرسائل الإلكترونية) ومحرر للصفحة الرئيسية.'] },
+      { role: 'مسؤولة فريق التكوين', dates: 'يناير 2026 – نونبر 2026', tech: [], points: ['تنظيم وتنشيط دورات تكوينية تقنية.', 'تأطير المتدربين ومواكبة الموظفين الجدد.', 'تحسين المحتوى ومسارات التكوين.'] },
       { project: 'Descours & Cabaud · Prolians', role: 'مطوّرة واجهات أمامية', dates: 'يوليوز 2026 – نونبر 2026', tech: tech.prolians, points: ['تطوير خصائص الواجهة الأمامية بـ React وNext.js وTypeScript.', 'المشاركة في تصميم مكوّنات نظام التصميم (Design System).', 'كتابة الاختبارات الآلية ومراجعتها بمساعدة GitHub Copilot.'] },
       { project: 'Fasst', role: 'مطوّرة Full Stack', dates: 'شتنبر 2025 – أبريل 2026', tech: tech.fasst, points: ['تدبير عقود التأمين وتوقيعها، من الواجهة الخلفية إلى الأمامية.', 'إدماج التوقيع الإلكتروني عبر Yousign.'] },
       { project: 'CsrAe', role: 'مطوّرة Full Stack', dates: 'يوليوز 2025 – شتنبر 2025', tech: tech.csrae, points: ['تطبيق لتدبير مدارس تعليم السياقة: خصائص جديدة، صيانة وتطوير.'] },
