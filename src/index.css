@@ -211,7 +211,7 @@ main { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
 .btn:disabled { opacity: 0.6; transform: none; }
 
 /* ---------- hero ---------- */
-.hero { display: grid; grid-template-columns: 1.2fr 0.8fr; align-items: center; gap: 40px; min-height: calc(100vh - 90px); padding: 40px 0 70px; }
+.hero { display: grid; grid-template-columns: 1fr 1.05fr; align-items: center; gap: 40px; min-height: calc(100vh - 90px); padding: 40px 0 70px; }
 .pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; }
 .available { border: 1px solid var(--l-aqua); color: var(--t-aqua); }
 .available i { width: 8px; height: 8px; border-radius: 50%; background: #5fd3b5; box-shadow: 0 0 0 4px rgba(95, 211, 181, 0.22); animation: pulse 2s infinite; }
@@ -237,20 +237,21 @@ main { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
 
 .hero-art { position: relative; }
 /* work collage: AZUL desktop screenshot + Spotter phones */
-.collage { height: 440px; }
+.collage { height: 530px; }
 .shot-card { position: absolute; margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--surface-2);
              box-shadow: 0 30px 60px -28px rgba(0, 0, 0, 0.65); transition: transform 0.5s cubic-bezier(0.3, 1.2, 0.5, 1); }
 .shot-card img { display: block; width: 100%; height: auto; }
 .shot-card figcaption { position: absolute; bottom: 12px; inset-inline-start: 12px; box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.5); }
-.azul-card { width: 88%; top: 18px; inset-inline-end: 0; transform: rotate(2.5deg); }
+/* kept straight: rotating a screenshot blurs its text */
+.azul-card { width: 94%; top: 10px; inset-inline-end: 0; }
 .azul-card figcaption { top: 44px; bottom: auto; inset-inline-start: auto; inset-inline-end: 12px; background: var(--surface); color: var(--t-blush); border: 1px solid var(--l-blush); }
 .azul-card .win { display: flex; gap: 6px; padding: 9px 12px; background: var(--surface); border-bottom: 1px solid var(--line); }
 .azul-card .win i { width: 9px; height: 9px; border-radius: 50%; background: var(--l-blush); }
 .azul-card .win i:nth-child(2) { background: var(--l-orchid); }
 .azul-card .win i:nth-child(3) { background: var(--l-aqua); }
-.spotter-card { width: 46%; bottom: 0; inset-inline-start: 0; transform: rotate(-5deg); background: #1d1e24; }
-.collage:hover .azul-card { transform: rotate(1deg) translateY(-6px); }
-.collage:hover .spotter-card { transform: rotate(-3deg) translateY(-6px); }
+.spotter-card { width: 40%; bottom: 0; inset-inline-start: -2%; background: #1d1e24; }
+.collage:hover .azul-card { transform: translateY(-6px); }
+.collage:hover .spotter-card { transform: translateY(-4px); }
 .raccoon.mini { position: absolute; width: 96px; inset-inline-end: 18px; bottom: 14px; opacity: 0.95; }
 [dir='rtl'] .raccoon.mini { transform: scaleX(-1); }
 .raccoon.tiny { width: 30px; vertical-align: middle; margin-inline-end: 8px; }
@@ -447,7 +448,7 @@ main { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
   .nav.scrolled { -webkit-mask-image: none; mask-image: none; }
   .hero { grid-template-columns: 1fr; min-height: auto; padding-top: 24px; gap: 28px; }
   .hero-art { width: 100%; max-width: 520px; margin: 8px auto 0; }
-  .collage { height: 340px; }
+  .collage { height: 380px; }
   .st4 { display: none; }
   .sticker { font-size: 0.78rem; padding: 4px 10px; }
   .about-grid, .contact-grid, .projects { grid-template-columns: 1fr; }
@@ -476,7 +477,10 @@ main { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
   .step-n { margin: 0; }
   .card { padding: 22px; }
   .stats { gap: 8px; grid-template-columns: 1fr; }
-  .collage { height: 270px; }
+  .collage { height: 335px; }
+  .spotter-card { width: 42%; }
+  .shot-card figcaption { font-size: 0.68rem; padding: 2px 8px; bottom: 6px; inset-inline-start: 6px; }
+  .azul-card figcaption { top: 34px; bottom: auto; inset-inline-start: auto; inset-inline-end: 6px; }
   .st5 { display: none; }
   .stats li { min-width: 0; flex: 1 1 100%; display: flex; align-items: center; gap: 14px; padding: 10px 16px; }
   .stats b { font-size: 1.5rem; min-width: 48px; }

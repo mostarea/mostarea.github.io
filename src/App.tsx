@@ -179,11 +179,11 @@ export default function App() {
                 <i />
                 <i />
               </div>
-              <img src="./azul.jpg" alt="AZUL Facturation" width="1600" height="1000" />
+              <img src="./azul-hero.png" alt="AZUL Facturation, tableau de bord" width="1120" height="606" />
               <figcaption className="chip">{c.hero.cardAzul}</figcaption>
             </figure>
             <figure className="shot-card spotter-card">
-              <img src="./hero-spotter.jpg" alt="Spotter" width="860" height="760" />
+              <img src="./hero-spotter.jpg" alt="Spotter, application mobile" width="620" height="548" />
               <figcaption className="chip status">{c.hero.cardSpotter}</figcaption>
             </figure>
             <span className="sticker st1">
