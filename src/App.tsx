@@ -1,5 +1,4 @@
 import { useEffect, useState, type FormEvent } from 'react';
-import Sparkles from './Sparkles';
 import Raccoon from './Raccoon';
 import { config, sendQuote } from './config';
 import { coreSkills, langs, otherSkills, projectTypes, reasons, skillName, t, type Lang, type Reason } from './content';
@@ -91,17 +90,6 @@ export default function App() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [showAllJobs, setShowAllJobs] = useState(false);
-  const [pixelInView, setPixelInView] = useState(false);
-  useEffect(() => {
-    const els = document.querySelectorAll('.sleeper, .peeker, .raccoon.mini, .hero-art');
-    const visible = new Set<Element>();
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((e) => (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)));
-      setPixelInView(visible.size > 0);
-    });
-    els.forEach((el) => io.observe(el));
-    return () => io.disconnect();
-  }, []);
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
     onScroll();
@@ -117,8 +105,11 @@ export default function App() {
       </div>
 
       <header className={`nav ${scrolled ? 'scrolled' : ''}`}>
-        <a href="#top" className="logo">
-          Asma<span>✿</span>
+        <a href="#top" className="logo" aria-label="Asma Mostare">
+          <span className="mono" aria-hidden>
+            AM
+          </span>
+          <span className="logo-name">Asma Mostare</span>
         </a>
         <nav id="site-menu" className={`links ${menuOpen ? 'open' : ''}`} onClick={() => setMenuOpen(false)}>
           <a href="#about">{c.nav.about}</a>
@@ -154,7 +145,7 @@ export default function App() {
               <i /> {c.hero.available}
             </span>
             <p className="hello">
-              {c.hero.hello} <span className="wave-hand">👋</span>
+              {c.hero.hello}
             </p>
             <h1>
               <span dir="ltr">
@@ -182,28 +173,23 @@ export default function App() {
             </ul>
           </div>
           <div className="hero-art">
-            <div className="bubble">{c.hero.bubble}</div>
             <div className="moon" />
-            <div className="orbit" />
             <Raccoon className="big" />
             <span className="sticker st1">
-              <span dir="ltr">☕ Java</span>
+              <span dir="ltr">Java</span>
             </span>
             <span className="sticker st2">
-              <span dir="ltr">⚛️ React</span>
+              <span dir="ltr">React</span>
             </span>
             <span className="sticker st3">
-              <span dir="ltr">🌱 Spring Boot</span>
+              <span dir="ltr">Spring Boot</span>
             </span>
             <span className="sticker st4">
-              <span dir="ltr">📱 React Native</span>
+              <span dir="ltr">React Native</span>
             </span>
             <span className="sticker st5">
-              <span dir="ltr">🟢 Node.js</span>
+              <span dir="ltr">Node.js</span>
             </span>
-            <span className="spark s1">✦</span>
-            <span className="spark s2">✧</span>
-            <span className="spark s3">✦</span>
           </div>
         </section>
 
@@ -292,17 +278,6 @@ export default function App() {
           <div className="projects">
             {c.projects.list.map((p, i) => (
               <article key={p.id} className={`card lift project reveal ${i === 0 ? 'featured c-blush' : i === 1 ? 'c-orchid' : 'c-aqua'}`}>
-                {i === 0 && (
-                  <>
-                    <div className="peeker" aria-hidden>
-                      <Raccoon item="none" />
-                    </div>
-                    <div className="paws" aria-hidden>
-                      <i />
-                      <i />
-                    </div>
-                  </>
-                )}
                 <div className={`shot shot-${p.id}`}>{p.image ? <img src={p.image} alt={p.name} loading="lazy" /> : <CodeArt />}</div>
                 <div className="project-body">
                   <div className="chips">
@@ -325,14 +300,6 @@ export default function App() {
         </section>
 
         <section id="skills" className="section band sec-mint">
-          <div className="sleeper" aria-hidden>
-            <Raccoon item="none" sleeping />
-            <span className="zzz">
-              <i>z</i>
-              <i>z</i>
-              <i>z</i>
-            </span>
-          </div>
           <SectionHead kicker={c.skills.kicker} title={c.skills.title} />
           <p className="sub-label reveal">{c.skills.core}</p>
           <div className="core-skills">
@@ -454,7 +421,6 @@ export default function App() {
                 </span>{' '}
                 {c.contact.cv}
               </a>
-              <Raccoon className="mini" item="letter" />
             </div>
           </div>
         </section>
@@ -466,12 +432,6 @@ export default function App() {
         </span>
       </footer>
 
-      <Sparkles />
-
-      <button className={`peek ${scrolled && !pixelInView ? 'show' : ''}`} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} aria-label={c.top}>
-        <span className="peek-bubble">{c.top} ↑</span>
-        <Raccoon className="peek-rc" item="none" />
-      </button>
     </>
   );
 }
@@ -575,13 +535,8 @@ function Tags({ items }: { items: readonly string[] }) {
 function SectionHead({ kicker, title }: { kicker: string; title: string }) {
   return (
     <div className="section-head reveal">
-      <span className="kicker">✦ {kicker}</span>
-      <h2>
-        {title}
-        <svg className="squiggle" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden>
-          <path d="M2 8 Q 14 1 26 8 T 50 8 T 74 8 T 98 8 T 122 8 T 146 8 T 170 8 T 198 8" />
-        </svg>
-      </h2>
+      <span className="kicker">{kicker}</span>
+      <h2>{title}</h2>
     </div>
   );
 }

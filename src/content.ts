@@ -160,7 +160,7 @@ const fr = {
     messageHint: 'Décrivez votre projet en quelques lignes : votre activité, vos besoins, vos idées…',
     send: 'Envoyer',
     sending: 'Envoi…',
-    sent: 'Merci ! Votre message est bien arrivé, je vous réponds très vite 💌',
+    sent: 'Merci, votre message est bien arrivé. Je vous réponds très vite.',
     error: 'Oups, l’envoi n’a pas fonctionné. Écrivez-moi directement par email ou sur WhatsApp.',
     mailFallback: 'Votre application email va s’ouvrir avec le message prêt.',
     or: 'Ou retrouvez-moi ici',
@@ -171,7 +171,7 @@ const fr = {
   theme: { light: 'Passer en mode clair', dark: 'Passer en mode sombre' },
   menu: 'Menu',
   top: 'Retour en haut',
-  footer: 'Fait avec ♡ et un petit raton laveur',
+  footer: 'Ingénieure Full Stack · Agadir, Maroc',
 };
 
 export type Copy = typeof fr;
@@ -299,7 +299,7 @@ const en: Copy = {
     messageHint: 'Tell me about your project in a few lines: your business, what you need, your ideas…',
     send: 'Send',
     sending: 'Sending…',
-    sent: 'Thank you! Your message arrived, I’ll get back to you very soon 💌',
+    sent: 'Thank you, your message arrived. I’ll get back to you very soon.',
     error: 'Oops, that didn’t work. Please email me or message me on WhatsApp.',
     mailFallback: 'Your email app will open with the message ready.',
     or: 'Or find me here',
@@ -310,7 +310,7 @@ const en: Copy = {
   theme: { light: 'Switch to light mode', dark: 'Switch to dark mode' },
   menu: 'Menu',
   top: 'Back to top',
-  footer: 'Made with ♡ and a little raccoon',
+  footer: 'Full Stack Engineer · Agadir, Morocco',
 };
 
 /* ============================== العربية ============================== */
@@ -436,7 +436,7 @@ const ar: Copy = {
     messageHint: 'صف مشروعك في بضعة أسطر: نشاطك، ما تحتاجه، أفكارك…',
     send: 'إرسال',
     sending: 'جارٍ الإرسال…',
-    sent: 'شكرا! وصلت رسالتك، سأرد عليك قريبا 💌',
+    sent: 'شكرا، وصلت رسالتك. سأرد عليك قريبا.',
     error: 'عذرا، حدث خطأ. راسلني مباشرة عبر البريد الإلكتروني أو واتساب.',
     mailFallback: 'سيفتح تطبيق البريد لديك والرسالة جاهزة.',
     or: 'أو تجدني هنا',
@@ -447,7 +447,7 @@ const ar: Copy = {
   theme: { light: 'التبديل إلى الوضع الفاتح', dark: 'التبديل إلى الوضع الليلي' },
   menu: 'القائمة',
   top: 'العودة إلى الأعلى',
-  footer: 'صُنع بحب ♡ وبمساعدة راكون صغير',
+  footer: 'مهندسة Full Stack · أكادير، المغرب',
 };
 
 export const t: Record<Lang, Copy> = { fr, en, ar };
