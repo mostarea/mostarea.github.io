@@ -174,10 +174,11 @@ export default function App() {
           </div>
           <div className="hero-art collage">
             <figure className="shot-card azul-card">
-              <div className="win" aria-hidden>
-                <i />
-                <i />
-                <i />
+              <div className="win">
+                <i aria-hidden />
+                <i aria-hidden />
+                <i aria-hidden />
+                <span className="demo-note">{c.hero.demo}</span>
               </div>
               <img src="./azul-hero.png" alt="AZUL Facturation, tableau de bord" width="1120" height="606" />
               <figcaption className="chip">{c.hero.cardAzul}</figcaption>
@@ -289,7 +290,10 @@ export default function App() {
           <div className="projects">
             {c.projects.list.map((p, i) => (
               <article key={p.id} className={`card lift project reveal ${i === 0 ? 'featured c-blush' : i === 1 ? 'c-orchid' : 'c-aqua'}`}>
-                <div className={`shot shot-${p.id}`}>{p.image ? <img src={p.image} alt={p.name} loading="lazy" /> : <CodeArt />}</div>
+                <div className={`shot shot-${p.id}`}>
+                  {p.image ? <img src={p.image} alt={p.name} loading="lazy" /> : <CodeArt />}
+                  {p.id === 'azul' && <span className="demo-note on-shot">{c.hero.demo}</span>}
+                </div>
                 <div className="project-body">
                   <div className="chips">
                     <span className="chip orchid">{p.tag}</span>

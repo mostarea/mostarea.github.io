@@ -52,6 +52,7 @@ const fr = {
     available: 'Disponible immédiatement',
     cardAzul: 'Freelance · AZUL Facturation',
     cardSpotter: 'App mobile · Spotter',
+    demo: 'Données de démonstration',
   },
   stats: [
     { n: '3+', l: 'ans d’expérience chez Norsys' },
@@ -104,7 +105,7 @@ const fr = {
     title: 'Projets',
     kicker: 'Ce que je construis',
     list: [
-      { id: 'azul', name: 'AZUL Facturation', tag: 'Freelance · 2026', title: 'Logiciel de devis et factures', description: 'Application de bureau pour une PME : création de devis et factures, registre, clients et tableau de bord, livrée en installeur Windows.', points: ['Statuts Brouillon / Envoyée / Réalisée', 'Calcul HT, TVA, TTC', 'Interface français / arabe', 'Du prototype Figma à l’installeur .exe'], tech: tech.azul, image: './azul-facture-crop.png' },
+      { id: 'azul', name: 'AZUL Facturation', tag: 'Freelance · 2026', title: 'Logiciel de devis et factures', description: 'Application de bureau pour une PME : création de devis et factures, registre, clients et tableau de bord, livrée en installeur Windows. Captures réalisées avec des données fictives.', points: ['Statuts Brouillon / Envoyée / Réalisée', 'Calcul HT, TVA, TTC', 'Interface français / arabe', 'Du prototype Figma à l’installeur .exe'], tech: tech.azul, image: './azul-facture-crop.png' },
       { id: 'spotter', name: 'Spotter', tag: 'Projet personnel · 2026', title: 'Application mobile de coaching sportif', description: 'Un coach dans la poche : l’app pose quelques questions (objectif, poids, taille, niveau, lieu d’entraînement) et génère un programme sur mesure.', points: ['393 exercices filtrables', 'Défis de 28 jours', 'Séances guidées avec chrono', 'Suivi du poids et des mensurations'], tech: tech.spotter, image: './spotter.jpg', status: 'En test sur Google Play' },
       { id: 'coding-hub', name: 'Coding Hub', tag: 'Norsys · 2026', title: 'Plateforme d’évaluation technique', description: 'Plateforme où les candidats passent des tests techniques. J’ai refait le back-office et construit l’écran d’examen façon IDE.', points: ['Kit UI partagé et mode sombre', 'Éditeur de code, chrono, sauvegarde auto', 'Thème et emails par client'], tech: tech.coding },
     ] as Project[],
@@ -192,6 +193,7 @@ const en: Copy = {
     available: 'Available now',
     cardAzul: 'Freelance · AZUL Facturation',
     cardSpotter: 'Mobile app · Spotter',
+    demo: 'Demo data',
   },
   stats: [
     { n: '3+', l: 'years at Norsys' },
@@ -244,7 +246,7 @@ const en: Copy = {
     title: 'Projects',
     kicker: 'Things I build',
     list: [
-      { id: 'azul', name: 'AZUL Facturation', tag: 'Freelance · 2026', title: 'Quotes & invoicing software', description: 'Desktop app for a small business: quotes, invoices, an invoice register, clients and a dashboard, shipped as a Windows installer.', points: ['Draft / Sent / Completed statuses', 'Pre-tax, VAT and total amounts', 'French / Arabic interface', 'From Figma prototype to .exe installer'], tech: tech.azul, image: './azul-facture-crop.png' },
+      { id: 'azul', name: 'AZUL Facturation', tag: 'Freelance · 2026', title: 'Quotes & invoicing software', description: 'Desktop app for a small business: quotes, invoices, an invoice register, clients and a dashboard, shipped as a Windows installer. Screenshots use fictional demo data.', points: ['Draft / Sent / Completed statuses', 'Pre-tax, VAT and total amounts', 'French / Arabic interface', 'From Figma prototype to .exe installer'], tech: tech.azul, image: './azul-facture-crop.png' },
       { id: 'spotter', name: 'Spotter', tag: 'Personal project · 2026', title: 'Fitness coaching mobile app', description: 'A coach in your pocket: the app asks a few questions (goal, weight, height, level, where you train) and builds a program just for you.', points: ['393 filterable exercises', '28-day challenges', 'Guided workouts with a timer', 'Weight and measurement tracking'], tech: tech.spotter, image: './spotter.jpg', status: 'In testing on Google Play' },
       { id: 'coding-hub', name: 'Coding Hub', tag: 'Norsys · 2026', title: 'Technical assessment platform', description: 'A platform where candidates take technical tests. I redesigned the back office and built the IDE-style exam screen.', points: ['Shared UI kit and dark mode', 'Code editor, timer, autosave', 'Per-client theme and emails'], tech: tech.coding },
     ],
@@ -330,6 +332,7 @@ const ar: Copy = {
     available: 'متاحة ابتداءً من الآن',
     cardAzul: 'عمل حر · AZUL Facturation',
     cardSpotter: 'تطبيق موبايل · Spotter',
+    demo: 'بيانات تجريبية',
   },
   stats: [
     { n: '3+', l: 'سنوات خبرة في Norsys' },
@@ -382,7 +385,7 @@ const ar: Copy = {
     title: 'مشاريعي',
     kicker: 'ما أبنيه',
     list: [
-      { id: 'azul', name: 'AZUL Facturation', tag: 'عمل حر · 2026', title: 'برنامج لعروض الأسعار والفواتير', description: 'تطبيق مكتبي لشركة صغيرة: إنشاء عروض الأسعار والفواتير، سجل الفواتير، الزبناء ولوحة قيادة، مع مثبّت لنظام Windows.', points: ['حالات: مسودة / مُرسلة / منجزة', 'حساب المبلغ دون رسوم، الضريبة والمجموع', 'واجهة بالفرنسية والعربية', 'من نموذج Figma إلى مثبّت ‎.exe'], tech: tech.azul, image: './azul-facture-crop.png' },
+      { id: 'azul', name: 'AZUL Facturation', tag: 'عمل حر · 2026', title: 'برنامج لعروض الأسعار والفواتير', description: 'تطبيق مكتبي لشركة صغيرة: إنشاء عروض الأسعار والفواتير، سجل الفواتير، الزبناء ولوحة قيادة، مع مثبّت لنظام Windows. الصور مأخوذة بمعطيات وهمية للعرض.', points: ['حالات: مسودة / مُرسلة / منجزة', 'حساب المبلغ دون رسوم، الضريبة والمجموع', 'واجهة بالفرنسية والعربية', 'من نموذج Figma إلى مثبّت ‎.exe'], tech: tech.azul, image: './azul-facture-crop.png' },
       { id: 'spotter', name: 'Spotter', tag: 'مشروع شخصي · 2026', title: 'تطبيق موبايل للتدريب الرياضي', description: 'مدرّب في جيبك: يطرح التطبيق بعض الأسئلة (الهدف، الوزن، الطول، المستوى، مكان التمرين) ثم يُعدّ برنامجا خاصا بك.', points: ['393 تمرينا مع فلاتر للبحث', 'تحديات لمدة 28 يوما', 'حصص موجّهة مع مؤقت', 'تتبّع الوزن والقياسات'], tech: tech.spotter, image: './spotter.jpg', status: 'قيد الاختبار على Google Play' },
       { id: 'coding-hub', name: 'Coding Hub', tag: 'Norsys · 2026', title: 'منصة للتقييم التقني', description: 'منصة يجتاز فيها المترشحون اختبارات تقنية. أعدت تصميم لوحة الإدارة وطوّرت شاشة الامتحان على شكل محرر كود.', points: ['مكتبة واجهات مشتركة ووضع ليلي', 'محرر كود، مؤقت وحفظ تلقائي', 'هوية بصرية ورسائل خاصة بكل عميل'], tech: tech.coding },
     ],

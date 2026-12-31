@@ -245,10 +245,14 @@ main { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
 /* kept straight: rotating a screenshot blurs its text */
 .azul-card { width: 94%; top: 10px; inset-inline-end: 0; }
 .azul-card figcaption { top: 44px; bottom: auto; inset-inline-start: auto; inset-inline-end: 12px; background: var(--surface); color: var(--t-blush); border: 1px solid var(--l-blush); }
-.azul-card .win { display: flex; gap: 6px; padding: 9px 12px; background: var(--surface); border-bottom: 1px solid var(--line); }
+.azul-card .win { display: flex; align-items: center; gap: 6px; padding: 9px 12px; background: var(--surface); border-bottom: 1px solid var(--line); }
 .azul-card .win i { width: 9px; height: 9px; border-radius: 50%; background: var(--l-blush); }
 .azul-card .win i:nth-child(2) { background: var(--l-orchid); }
 .azul-card .win i:nth-child(3) { background: var(--l-aqua); }
+/* "demo data" notice: AZUL is a real client, the screenshots use fictional data */
+.demo-note { margin-inline-start: auto; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.02em; color: var(--muted); }
+.demo-note::before { content: ''; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #f0b45a; margin-inline-end: 6px; vertical-align: 1px; }
+.demo-note.on-shot { position: absolute; bottom: 12px; inset-inline-end: 12px; padding: 4px 10px; border-radius: 999px; background: rgba(20, 17, 30, 0.82); color: #f3f1fb; }
 .spotter-card { width: 40%; bottom: 0; inset-inline-start: -2%; background: #1d1e24; }
 .collage:hover .azul-card { transform: translateY(-6px); }
 .collage:hover .spotter-card { transform: translateY(-4px); }
