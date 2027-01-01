@@ -237,23 +237,24 @@ main { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
 
 .hero-art { position: relative; }
 /* work collage: AZUL desktop screenshot + Spotter phones */
-.collage { height: 530px; }
+.collage { height: 490px; }
 .shot-card { position: absolute; margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--surface-2);
              box-shadow: 0 30px 60px -28px rgba(0, 0, 0, 0.65); transition: transform 0.5s cubic-bezier(0.3, 1.2, 0.5, 1); }
 .shot-card img { display: block; width: 100%; height: auto; }
 .shot-card figcaption { position: absolute; bottom: 12px; inset-inline-start: 12px; box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.5); }
 /* kept straight: rotating a screenshot blurs its text */
-.azul-card { width: 94%; top: 10px; inset-inline-end: 0; }
-.azul-card figcaption { top: 44px; bottom: auto; inset-inline-start: auto; inset-inline-end: 12px; background: var(--surface); color: var(--t-blush); border: 1px solid var(--l-blush); }
+.azul-card { width: 80%; top: 30px; inset-inline-start: 0; }
 .azul-card .win { display: flex; align-items: center; gap: 6px; padding: 9px 12px; background: var(--surface); border-bottom: 1px solid var(--line); }
 .azul-card .win i { width: 9px; height: 9px; border-radius: 50%; background: var(--l-blush); }
 .azul-card .win i:nth-child(2) { background: var(--l-orchid); }
 .azul-card .win i:nth-child(3) { background: var(--l-aqua); }
 /* "demo data" notice: AZUL is a real client, the screenshots use fictional data */
+.azul-card .win-title { position: static; box-shadow: none; padding: 0; margin-inline-start: 8px; font-size: 0.72rem; font-weight: 700; color: var(--ink); white-space: nowrap; }
 .demo-note { margin-inline-start: auto; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.02em; color: var(--muted); }
 .demo-note::before { content: ''; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #f0b45a; margin-inline-end: 6px; vertical-align: 1px; }
 .demo-note.on-shot { position: absolute; bottom: 12px; inset-inline-end: 12px; padding: 4px 10px; border-radius: 999px; background: rgba(20, 17, 30, 0.82); color: #f3f1fb; }
-.spotter-card { width: 40%; bottom: 0; inset-inline-start: -2%; background: #1d1e24; }
+/* real Spotter phone screen on the right, only overlapping the AZUL card's edge */
+.spotter-card { width: 30%; top: 96px; inset-inline-end: 0; background: #1d1e24; border: 5px solid #3e3f48; border-radius: 26px; }
 .collage:hover .azul-card { transform: translateY(-6px); }
 .collage:hover .spotter-card { transform: translateY(-4px); }
 .raccoon.mini { position: absolute; width: 96px; inset-inline-end: 18px; bottom: 14px; opacity: 0.95; }
@@ -263,11 +264,11 @@ main { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
   position: absolute; z-index: 3; padding: 6px 14px; border-radius: 999px; font-weight: 700; font-size: 0.86rem;
   background: var(--surface-2); border: 1px solid var(--line); animation: float 5s ease-in-out infinite; white-space: nowrap;
 }
-.st1 { top: -4%; inset-inline-end: 6%; color: var(--t-mint); border-color: var(--l-aqua); }
-.st2 { top: 38%; inset-inline-start: -6%; color: var(--t-aqua); border-color: var(--l-aqua); animation-delay: -1.2s; }
-.st3 { bottom: 8%; inset-inline-end: 2%; color: var(--t-blush); border-color: var(--l-blush); animation-delay: -2.4s; }
-.st4 { top: 58%; inset-inline-end: -4%; color: var(--t-orchid); border-color: var(--l-orchid); animation-delay: -3.3s; }
-.st5 { bottom: -5%; inset-inline-start: 40%; color: var(--t-mint); border-color: var(--l-aqua); animation-delay: -4.1s; }
+.st1 { top: 1%; inset-inline-start: 60%; color: var(--t-mint); border-color: var(--l-aqua); }
+.st2 { top: 71%; inset-inline-start: 2%; color: var(--t-aqua); border-color: var(--l-aqua); animation-delay: -1.2s; }
+.st3 { top: 84%; inset-inline-start: 9%; color: var(--t-blush); border-color: var(--l-blush); animation-delay: -2.4s; }
+.st4 { top: 84%; inset-inline-start: 32%; color: var(--t-orchid); border-color: var(--l-orchid); animation-delay: -3.3s; }
+.st5 { top: 71%; inset-inline-start: 22%; color: var(--t-mint); border-color: var(--l-aqua); animation-delay: -4.1s; }
 @keyframes float { 50% { translate: 0 -10px; } }
 
 /* raccoon parts */
@@ -339,6 +340,9 @@ main { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
 .project:hover .shot img { transform: scale(1.04); }
 .featured .shot img { position: absolute; inset: 0; }
 .shot-spotter { background: #1d1e24; }
+/* show the whole three-phone showcase */
+.project .shot-spotter { height: auto; aspect-ratio: 16 / 10; }
+.project .shot-spotter img { object-fit: contain; }
 .shot-spotter img { object-fit: contain; }
 .shot-azul img { object-fit: cover; object-position: top left; }
 .project-body { padding: 22px 26px 26px; }
@@ -452,8 +456,8 @@ main { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
   .nav.scrolled { -webkit-mask-image: none; mask-image: none; }
   .hero { grid-template-columns: 1fr; min-height: auto; padding-top: 24px; gap: 28px; }
   .hero-art { width: 100%; max-width: 520px; margin: 8px auto 0; }
-  .collage { height: 380px; }
-  .st4 { display: none; }
+  .collage { height: 400px; }
+  .st4 { top: 84%; inset-inline-start: 32%; color: var(--t-orchid); border-color: var(--l-orchid); animation-delay: -3.3s; }
   .sticker { font-size: 0.78rem; padding: 4px 10px; }
   .about-grid, .contact-grid, .projects { grid-template-columns: 1fr; }
   .project.featured { grid-template-columns: 1fr; }
@@ -481,11 +485,11 @@ main { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
   .step-n { margin: 0; }
   .card { padding: 22px; }
   .stats { gap: 8px; grid-template-columns: 1fr; }
-  .collage { height: 335px; }
-  .spotter-card { width: 42%; }
+  .collage { height: 320px; }
+  .azul-card .win-title, .spotter-card figcaption, .st3, .st4 { display: none; }
+  .spotter-card { width: 31%; top: 64px; border-width: 3px; border-radius: 16px; }
   .shot-card figcaption { font-size: 0.68rem; padding: 2px 8px; bottom: 6px; inset-inline-start: 6px; }
-  .azul-card figcaption { top: 34px; bottom: auto; inset-inline-start: auto; inset-inline-end: 6px; }
-  .st5 { display: none; }
+  .st5 { top: 71%; inset-inline-start: 22%; color: var(--t-mint); border-color: var(--l-aqua); animation-delay: -4.1s; }
   .stats li { min-width: 0; flex: 1 1 100%; display: flex; align-items: center; gap: 14px; padding: 10px 16px; }
   .stats b { font-size: 1.5rem; min-width: 48px; }
   .section { padding: 52px 0; }

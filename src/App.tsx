@@ -178,13 +178,13 @@ export default function App() {
                 <i aria-hidden />
                 <i aria-hidden />
                 <i aria-hidden />
+                <figcaption className="win-title">{c.hero.cardAzul}</figcaption>
                 <span className="demo-note">{c.hero.demo}</span>
               </div>
               <img src="./azul-hero.png" alt="AZUL Facturation, tableau de bord" width="1120" height="606" />
-              <figcaption className="chip">{c.hero.cardAzul}</figcaption>
             </figure>
             <figure className="shot-card spotter-card">
-              <img src="./hero-spotter.jpg" alt="Spotter, application mobile" width="620" height="548" />
+              <img src="./hero-spotter.png" alt="Spotter, application mobile" width="400" height="779" />
               <figcaption className="chip status">{c.hero.cardSpotter}</figcaption>
             </figure>
             <span className="sticker st1">
